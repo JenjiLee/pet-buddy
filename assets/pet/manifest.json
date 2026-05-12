@@ -1,0 +1,13 @@
+{
+  "idle": "idle.png",
+  "blink": "blink.png",
+  "sleep": "sleep.png",
+  "jump": "jump.png",
+  "pet": "pet.png",
+  "eat": "eat.png",
+  "focus": "focus.png",
+  "music": "music.png",
+  "celebrate": "celebrate.png",
+  "coffee": "coffee.png",
+  "headphones": "headphones.png"
+}

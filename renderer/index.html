@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet Buddy</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="desktop-pet" id="desktopPet">
+      <div class="speech-bubble" id="statusBubble">
+        <span class="bubble-message" id="bubbleMessage">今天也一起待着吧</span>
+        <span class="focus-time hidden" id="focusTime">25:00</span>
+        <span class="focus-progress hidden" id="focusProgress">
+          <span class="focus-progress-fill" id="focusProgressFill"></span>
+        </span>
+      </div>
+      <button class="pet-button" id="petButton" aria-label="桌面宠物">
+        <img class="pet-sprite" id="petSprite" src="../assets/pet/idle.png" alt="小蓝芽" />
+        <span class="effect hidden" id="effectText"></span>
+      </button>
+    </main>
+    <script src="./renderer.js"></script>
+  </body>
+</html>
