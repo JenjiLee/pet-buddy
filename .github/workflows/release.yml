@@ -20,12 +20,11 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
       - name: Install dependencies
         run: |
-          npm ci --include=dev
-          node node_modules/electron/install.js
+          rm -f package-lock.json
+          npm install --include=dev --registry=https://registry.npmjs.org --foreground-scripts
 
       - name: Build macOS app
         run: npm run build:mac
